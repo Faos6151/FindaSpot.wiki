@@ -1,5 +1,1 @@
-Purpose: Describe the user experience flow, including the navigation and interaction within the app.
-
-Wireframes: Visual sketches of each app screen.
-
-App Screen Flow: Flowchart showing the sequence of user interactions and transitions between screens.
+<img width="1050" height="1650" alt="image" src="https://github.com/user-attachments/assets/24961961-b7a2-49eb-ade2-6b8f500e5955" />
