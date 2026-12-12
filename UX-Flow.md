@@ -9,4 +9,4 @@
 <img width="624" height="1357" alt="image" src="https://github.com/user-attachments/assets/89b96bda-cc42-4756-ae3c-729612b8b755" />
 <img width="615" height="1353" alt="image" src="https://github.com/user-attachments/assets/dda9984c-93d5-4d97-9a53-fd90257e27d3" />
 <img width="621" height="1352" alt="image" src="https://github.com/user-attachments/assets/ca6ca6a9-b220-4923-bfc4-629576d46b2b" />
-<img width="1050" height="1650" alt="ProfileSetup – iPhone 18 Pro Max" src="https://github.com/user-attachments/assets/740c7bff-74a8-4f01-add7-e3bc964c6f00" />
+<img width="1320" height="2868" alt="ProfileSetup – iPhone 18 Pro Max" src="https://github.com/user-attachments/assets/1be089ac-37f9-4cb9-a4cd-e764d1c11515" />
