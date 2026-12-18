@@ -8,7 +8,7 @@ Backend Architecture.  Overview of the backend structure, including the server, 
 
 FindaSpot uses a client-to-cloud architecture. The FlutterFlow application provides the user interface, and Firebase supplies managed backend services. This separation allows users to interact with the same shared parking reports without requiring the team to maintain a dedicated application server.
 
-Frontend architecture
+</p><h2>Frontend Architecture</h2>
 The application is developed visually in FlutterFlow and runs as a Flutter/Dart client. The interface is divided into reusable screens and user actions, rather than a collection of separate applications.
 
 
